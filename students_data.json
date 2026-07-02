@@ -1,0 +1,17 @@
+[
+  {
+    "student_id": "001",
+    "name": "aabb",
+    "gender": "男",
+    "age": 41,
+    "class_name": "A001",
+    "phone": "15365529111",
+    "scores": {
+      "语文": 23.0,
+      "数学": 41.0,
+      "英语": 32.0
+    },
+    "total_score": 96.0,
+    "average_score": 32.0
+  }
+]
